@@ -1,0 +1,2 @@
+com.miempresa.applistatareas.VistaListaTareas
+com.miempresa.applistatareas.VistaListaTareas$VistaListaTareas

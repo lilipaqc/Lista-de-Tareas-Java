@@ -1,0 +1,5 @@
+com.miempresa.applistatareas.ControladorTareas$ManejadorBotonCompletar
+com.miempresa.applistatareas.ControladorTareas$ManejadorBotonAnadir
+com.miempresa.applistatareas.ControladorTareas
+com.miempresa.applistatareas.ControladorTareas$ManejadorBotonEliminar
+com.miempresa.applistatareas.ControladorTareas$ManejadorDobleClic
